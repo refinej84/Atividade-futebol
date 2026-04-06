@@ -1,0 +1,25 @@
+body {
+    background: linear-gradient(135deg, #f0f4f8, #dbeafe);
+    font-family: Arial, sans-serif;
+}
+
+.titulo {
+    color: #1e3a8a;
+    font-weight: bold;
+}
+
+.tabela-custom {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.tabela-custom thead {
+    background-color: #1e3a8a;
+    color: white;
+}
+
+.tabela-custom tbody tr:hover {
+    background-color: #e0f2fe;
+}
