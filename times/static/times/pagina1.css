@@ -4,21 +4,12 @@
     box-sizing: border-box;    
 }
 
-html {
-    height: 100%;
-}
-
-body.bg-imagem {
-    background: url("/static/imgs/futebol walp.ofc.png") no-repeat center center fixed;
-    background-size: cover;
-}
-
 body {
     font-family: Arial, sans-serif;
-    min-height: 100vh;
-    margin: 0;
-    width: 100%;
-    background: red !important;
+}
+
+.btn {
+    margin-right: 5px;
 }
 
 body.bg-imagem {
