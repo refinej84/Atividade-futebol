@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;    
+}
+
+html {
+    height: 100%;
+}
+
+body.bg-imagem {
+    background: url("/static/imgs/futebol walp.ofc.png") no-repeat center center fixed;
+    background-size: cover;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    width: 100%;
+    background: red !important;
+}
+
+body.bg-imagem {
+    min-height: 100vh;
+    background-image: url("/static/imgs/futebol walp.ofc.png") !important;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.titulo {
+    color: #ffffff;
+    font-weight: bold;
+    -webkit-text-stroke: 2% #ffffff;
+    border: 2px solid rgb(255, 220, 235);
+    border-radius: 10px;
+     background-color: rgb(255, 117, 174);;  
+    padding: 2px;
+}
+
+.tabela-custom {
+    width: 100%;
+    background-color: rgb(254, 221, 232);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    padding: 20px;
+    border: 2px solid rgb(248, 242, 244);
+    border-radius: 10px;
+}
+
+.tabela-custom thead tr {
+    background-color: rgb(255, 117, 174);
+    color: white;
+}
+
+.tabela-custom tbody tr:hover {
+    background-color: #ffb3d8;
+    cursor: pointer;
+}
+
+.tabela-custom th,
+.tabela-custom td {
+    padding: 12px;
+    text-align: left;
+}
