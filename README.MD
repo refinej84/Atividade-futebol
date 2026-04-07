@@ -76,11 +76,17 @@ python manage.py runserver
 
 ## Estrutura do projeto
 
+```
 times/
 ├── models.py
 ├── views.py
 ├── urls.py
 ├── templates/
+    └──times/
+├── static/
+    ├──imgs/
+    └──times
+```
 
 ---
 
