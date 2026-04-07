@@ -12,15 +12,36 @@ body {
     margin-right: 5px;
 }
 
+.btn:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    border-color: #ffb3d8;
+}
+
+.btn-danger:hover {
+    background-color: rgb(207, 13, 94) !important;
+    border-color: rgb(255, 117, 174);
+}
+
+.btn-danger{
+    background-color: rgb(242, 71, 142);
+}
+
 .btn-success{
     background-color: rgb(255, 117, 174) !important;
-    border-color: white;
+    border-color: rgb(255, 174, 207);
     border: 2px solid;
+}
+
+.btn-warning:hover{
+    color: white;
+    background-color: rgb(242, 71, 142) !important;
 }
 
 .btn-warning{
     background-color: rgb(255, 117, 174) !important;
     color: white;
+    border-color: rgb(255, 117, 174);
 }
 
 body.bg-imagem {
@@ -39,6 +60,7 @@ body.bg-imagem {
     border-radius: 10px;
      background-color: rgb(255, 117, 174);;  
     padding: 2px;
+    box-shadow: 0 5px 15px rgba(142, 0, 66, 0.427);
 }
 
 .tabela-custom {
@@ -46,7 +68,7 @@ body.bg-imagem {
     background-color: rgb(254, 221, 232);
     border-radius: 10px;
     overflow: hidden;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    box-shadow: 0 5px 15px rgba(142, 0, 66, 0.427);
     padding: 20px;
     border: 2px solid rgb(248, 242, 244);
     border-radius: 10px;
