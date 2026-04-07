@@ -12,6 +12,17 @@ body {
     margin-right: 5px;
 }
 
+.btn-success{
+    background-color: rgb(255, 117, 174) !important;
+    border-color: white;
+    border: 2px solid;
+}
+
+.btn-warning{
+    background-color: rgb(255, 117, 174) !important;
+    color: white;
+}
+
 body.bg-imagem {
     min-height: 100vh;
     background-image: url("/static/imgs/futebol walp.ofc.png") !important;

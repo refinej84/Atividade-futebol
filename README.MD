@@ -8,6 +8,9 @@ Este projeto é uma aplicação web desenvolvida com **Django** para exibir info
 
 * Listagem de times cadastrados
 * Exibição em formato simples (tabela ou lista)
+* Criação de novos times
+* Edição de times existentes
+* Exclusão de times
 * Interface leve utilizando Bootstrap
 * Gerenciamento de dados pelo painel administrativo do Django
 

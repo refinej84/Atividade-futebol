@@ -8,12 +8,11 @@ def lista_times(request):
 def criar_time(request):
     if request.method == 'POST':
         Time.objects.create(
-            nome=request.POST['nome'],
-            cidade=request.POST['cidade'],
-            fundacao=request.POST['fundacao']
+            nome=request.POST.get('nome'),
+            cidade=request.POST.get('cidade'),
+            fundacao=request.POST.get('fundacao')
         )
-        return redirect('lista_times')
-    return render(request, 'times/criar.html')
+    return redirect('lista_times')
 
 
 def editar_time(request, id):
